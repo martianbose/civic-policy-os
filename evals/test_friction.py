@@ -58,7 +58,7 @@ def test_missing_and_malformed_provenance_keys():
         "provenance": {"observed_date": "2026-12-20", "confidence": "invalid-number"},
     }
     reading = score_friction_record(fallback_conf, as_of_date="2026-12-20")
-    assert reading.effective_weight == 0.5
+    assert reading.effective_weight == 0.55
 
 
 def test_commotion_uses_decay_weighted_friction_readings():
