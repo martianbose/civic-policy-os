@@ -1,5 +1,8 @@
 name: Verify Integrity & Boundaries
-on: [pull_request]
+on:
+  push:
+    branches: [main]
+  pull_request:
 jobs:
   audit:
     runs-on: ubuntu-latest
