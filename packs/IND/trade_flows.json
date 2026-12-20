@@ -1,0 +1,25 @@
+{
+  "currency": "INR",
+  "as_of_cutoff": "2026-12-20",
+  "flows": [
+    {
+      "partner": "SGP",
+      "resource": "specialty_chemicals",
+      "unit_price_foreign": 14.0,
+      "fx_rate_to_local": 62.5,
+      "tariff_rate": 0.05,
+      "shipping_per_unit": 18.0,
+      "domestic_unit_cost": 940.0,
+      "supply_risk_score": 0.3,
+      "stability_context": {
+        "political_stability": "moderate_subnational_friction",
+        "active_disruptions": [
+          "localized industrial and corridor transit friction"
+        ],
+        "work_hindrance_level": "moderate",
+        "disruption_risk_penalty": 0.1,
+        "last_verified": "2026-12-20"
+      }
+    }
+  ]
+}
