@@ -1,0 +1,5 @@
+[
+  {"code": "U_OWN_REV", "tier": "union", "amount": 60.0, "published_at": "2025-01-10", "vintage": "FY25-BE"},
+  {"code": "U_TRF_OUT", "tier": "union", "amount": 40.0, "published_at": "2025-01-10", "vintage": "FY25-BE", "is_transfer_out": true},
+  {"code": "S_GRT", "tier": "state", "amount": 40.0, "published_at": "2025-01-10", "vintage": "FY25-BE", "is_transfer_in": true}
+]

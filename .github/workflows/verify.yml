@@ -1,0 +1,13 @@
+name: Verify Integrity & Boundaries
+on: [pull_request]
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - run: PYTHONPATH=. python scripts/verify_locks.py --packs-dir packs
+      - run: PYTHONPATH=. pytest evals -m postmortem -v

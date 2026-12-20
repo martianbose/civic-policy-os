@@ -1,0 +1,12 @@
+{
+  "iso3": "SGP",
+  "name": "Singapore",
+  "fidelity_tier": "tier-1",
+  "supported_engines": ["budget_sim", "equity_audit"],
+  "currency": "SGD",
+  "as_of_date": "2025-02-01",
+  "reported_total": 100.0,
+  "out_of_scope_boundaries": [
+    "Central bank / monetary policy reaction functions"
+  ]
+}

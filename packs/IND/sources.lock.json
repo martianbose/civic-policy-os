@@ -1,0 +1,38 @@
+{
+  "schema_version": "sources.lock.v1",
+  "iso3": "IND",
+  "sources": [
+    {
+      "id": "IND_manifest",
+      "path": "manifest.json",
+      "sha256": "0cf2eb94924d9b256361a138c75d91b51da9dcd8e5882412b1cb982ceb8dc29e",
+      "license": "GODL-India",
+      "published_at": "2025-01-10",
+      "vintage": "FY25-BE"
+    },
+    {
+      "id": "IND_tax_schema",
+      "path": "tax_schema.json",
+      "sha256": "39c70017fcc29e32ddb86128ca0a8623e42132aca9952bc698a1a1a834067bdb",
+      "license": "GODL-India",
+      "published_at": "2025-01-10",
+      "vintage": "FY25-BE"
+    },
+    {
+      "id": "IND_transfers",
+      "path": "transfers.json",
+      "sha256": "97f2801d986ff5eeae82ae59d2499458887e63f092870f3c85e4ae69199299b2",
+      "license": "GODL-India",
+      "published_at": "2025-01-10",
+      "vintage": "FY25-BE"
+    },
+    {
+      "id": "IND_ledger",
+      "path": "ledger.json",
+      "sha256": "159a08a03d3817f5c72282458fd9b8ecae5bcaced53e6e17fe455d854add00b4",
+      "license": "GODL-India",
+      "published_at": "2025-01-10",
+      "vintage": "FY25-BE"
+    }
+  ]
+}
