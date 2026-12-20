@@ -2,6 +2,18 @@
 
 civic-policy-os is an open-source, multi-nation policy simulation and decision-support platform for evaluating budgets, drafting policy amendments, and comparing fiscal trade-offs with verifiable provenance. Every run enforces SHA-256 source lockfiles, strict temporal cutoffs, deterministic ledger reconciliation, and explicit out-of-scope boundaries.
 
+## Overview
+
+`civic-policy-os` is an open-source, multi-nation policy simulation and decision-support platform. It helps analysts, researchers, and engineers test government budgets, draft policy amendments, and compare fiscal trade-offs across countries. Every run is tied back to verified data so results stay reproducible and easy to audit:
+
+* **Verifiable data provenance:** Each country pack is locked with SHA-256 checksums (`sources.lock.json`), license details, and source dates. This stops silent edits or unattributed inputs.
+* **Strict time cutoffs:** Temporal cutoffs block future data from leaking into historical or baseline runs. Vintage-drift checks also flag when source numbers change between revisions.
+* **Deterministic ledger reconciliation:** Built-in checks confirm that budgets balance, intergovernmental transfers match on both sides (transfer symmetry), and off-budget items are clearly disclosed.
+* **Explicit scope boundaries:** Engine capability gates show what each country tier supports and flag out-of-scope policy questions instead of guessing.
+* **Dual licensing:** The codebase uses the MIT License, while upstream country-pack data follows its own separate licenses (`data/LICENSING.md`).
+
+The repo currently includes fixture packs for **Singapore (`SGP`, Tier 1)** and **India (`IND`, Tier 2)**, along with CLI verifiers, automated `pytest` evaluations, and a GitHub Actions workflow.
+
 ## Repository Contents
 
 - LICENSE - MIT License for the software codebase.
