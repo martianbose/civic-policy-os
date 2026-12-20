@@ -1,0 +1,15 @@
+{
+  "country": "IND",
+  "incidents": [
+    {
+      "event_id": "IND-2026-02-LAB",
+      "corridor": "industrial_transit",
+      "category": "strike",
+      "severity": 0.45,
+      "start_date": "2026-02-12",
+      "status": "monitoring",
+      "work_hindrance_days": 3,
+      "resolved": false
+    }
+  ]
+}

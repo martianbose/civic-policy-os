@@ -1,0 +1,97 @@
+{
+  "country": "IND",
+  "weights": {
+    "transit_delay": 0.35,
+    "dispute_pendency": 0.25,
+    "wage_lag": 0.20,
+    "violence_share": 0.20
+  },
+  "half_life_days": 14,
+  "records": [
+    {
+      "scope_id": "IND-WB",
+      "scope_type": "state",
+      "demonstration_count": 12,
+      "work_stoppage_days": 1.0,
+      "metrics": {
+        "transit_delay_norm": 0.35,
+        "dispute_pendency_norm": 0.55,
+        "wage_lag_norm": 0.45,
+        "violence_share": 0.22
+      },
+      "provenance": {
+        "source_type": "event_tracker_verified",
+        "confidence": 0.80,
+        "observed_date": "2026-12-14"
+      }
+    },
+    {
+      "scope_id": "CORR-HALDIA-KOLKATA",
+      "scope_type": "corridor",
+      "demonstration_count": 2,
+      "work_stoppage_days": 2.0,
+      "metrics": {
+        "transit_delay_norm": 0.65,
+        "dispute_pendency_norm": 0.40,
+        "wage_lag_norm": 0.30,
+        "violence_share": 0.05
+      },
+      "provenance": {
+        "source_type": "port_authority_advisory",
+        "confidence": 0.95,
+        "observed_date": "2026-12-18"
+      }
+    },
+    {
+      "scope_id": "CORR-NCR-NOIDA-GURUGRAM",
+      "scope_type": "corridor",
+      "demonstration_count": 4,
+      "work_stoppage_days": 0.0,
+      "metrics": {
+        "transit_delay_norm": 0.20,
+        "dispute_pendency_norm": 0.35,
+        "wage_lag_norm": 0.40,
+        "violence_share": 0.0
+      },
+      "provenance": {
+        "source_type": "official_labor_bulletin",
+        "confidence": 1.0,
+        "observed_date": "2026-12-17"
+      }
+    },
+    {
+      "scope_id": "CORR-CHN-ENNORE",
+      "scope_type": "corridor",
+      "demonstration_count": 1,
+      "work_stoppage_days": 0.5,
+      "metrics": {
+        "transit_delay_norm": 0.25,
+        "dispute_pendency_norm": 0.20,
+        "wage_lag_norm": 0.15,
+        "violence_share": 0.0
+      },
+      "provenance": {
+        "source_type": "port_authority_advisory",
+        "confidence": 0.95,
+        "observed_date": "2026-12-19"
+      }
+    },
+    {
+      "scope_id": "IND-DL",
+      "scope_type": "ut",
+      "demonstration_count": 18,
+      "work_stoppage_days": 0.0,
+      "metrics": {
+        "transit_delay_norm": 0.15,
+        "dispute_pendency_norm": 0.30,
+        "wage_lag_norm": 0.25,
+        "violence_share": 0.02
+      },
+      "provenance": {
+        "source_type": "media_report",
+        "confidence": 0.55,
+        "observed_date": "2026-12-12"
+      }
+    }
+  ]
+}
